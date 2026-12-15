@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panir.py"
+version = "0.1.1"
+description = "A modern, async, fully-typed Python library for building bots on Panir — کتابخانهٔ مدرن پایتون برای ساخت ربات‌های پنیر"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "panir.py developers" }]
+keywords = ["panir", "bot", "api", "async", "websocket", "chatbot", "پنیر", "ربات", "کتابخانه"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: AsyncIO",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = ["aiohttp>=3.8.0,<6"]
+
+[project.urls]
+Homepage = "https://panir.lol"
+
+[tool.setuptools]
+packages = ["panir"]
+
+[tool.setuptools.package-data]
+panir = ["py.typed"]

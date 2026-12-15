@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+
+# Editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local probe scripts
+scripts/
+
+# CI needs a token with workflow scope — add manually or re-grant
+.github/
