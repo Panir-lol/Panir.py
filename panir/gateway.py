@@ -3,7 +3,7 @@
 
 چرخهٔ اتصال بر اساس مستندات رسمی:
 
-* اتصال به ``wss://panir.lol/gateway/?v=1&encoding=json``
+* اتصال به ``wss://app.panir.lol/gateway/?v=1&encoding=json``
 * دریافت **Hello** (op 10) با ``heartbeat_interval``
 * ارسال **Heartbeat** (op 1) با آخرین شمارهٔ Dispatch
 * ارسال **Identify** (op 2) با توکن بات (بدون پیشوند ``Bot``)
@@ -25,7 +25,7 @@ from .types import JSONDict
 
 __all__ = ("Gateway",)
 
-GATEWAY_URL = "wss://panir.lol/gateway/?v=1&encoding=json"
+GATEWAY_URL = "wss://app.panir.lol/gateway/?v=1&encoding=json"
 
 # آپ‌کدهای گیت‌وی
 OP_DISPATCH = 0

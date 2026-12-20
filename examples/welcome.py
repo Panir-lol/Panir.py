@@ -52,7 +52,7 @@ async def on_member_join(member: panir.Member):
             colour=panir.Colour.green(),
         )
         if member.avatar:
-            embed.set_thumbnail(url=f"https://panir.lol/avatars/{member.id}/{member.avatar}.webp")
+            embed.set_thumbnail(url=f"https://app.panir.lol/avatars/{member.id}/{member.avatar}.webp")
         embed.set_footer(text=f"عضو #{guild.member_count} • {member.id}")
         await channel.send(embed=embed)
 

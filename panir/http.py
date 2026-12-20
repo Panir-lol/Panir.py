@@ -19,7 +19,7 @@ from .types import JSONDict
 
 __all__ = ("HTTPClient",)
 
-API_BASE = "https://panir.lol/api"
+API_BASE = "https://app.panir.lol/api"
 
 
 class HTTPClient:
@@ -40,7 +40,7 @@ class HTTPClient:
         self._rate = RateLimiter()
         self._closed = False
         from . import __version__
-        self.user_agent = user_agent or f"panir.py/{__version__} (Python; https://panir.lol)"
+        self.user_agent = user_agent or f"panir.py/{__version__} (Python; https://app.panir.lol)"
 
     # ------------------------------------------------------------- session
     async def _ensure_session(self) -> aiohttp.ClientSession:

@@ -31,7 +31,7 @@ classifiers = [
 dependencies = ["aiohttp>=3.8.0,<6"]
 
 [project.urls]
-Homepage = "https://panir.lol"
+Homepage = "https://app.panir.lol"
 
 [tool.setuptools]
 packages = ["panir"]
